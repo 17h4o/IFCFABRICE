@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="L'Atelier de Camille, créations céramiques artisanales haut de gamme."
+    />
+    <title>L'Atelier de Camille</title>
+    <link rel="preload" href="./assets/Header.png" as="image" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="header" id="top">
+      <div class="container header__inner">
+        <a href="#top" class="header__brand" aria-label="Retour en haut de page">
+          <img src="./assets/Logo.jpg" alt="Logo L'Atelier de Camille" class="header__logo" />
+        </a>
+
+        <button class="header__burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="header__nav" aria-label="Navigation principale">
+          <a href="#galerie">Galeries</a>
+          <a href="#services">Nos Ateliers</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section">
+        <div class="container">
+          <div class="hero__visual reveal">
+            <span class="hero__shape" aria-hidden="true"></span>
+            <img src="./assets/Header.png" alt="Vue de l'atelier de Camille" />
+          </div>
+          <div class="hero__content reveal">
+            <h2>L'âme de l'atelier</h2>
+            <p>
+              Dans un atelier baigné de lumière, Camille façonne des pièces uniques qui célèbrent
+              la matière, le geste et l'authenticité. Chaque création allie élégance intemporelle et
+              caractère artisanal.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="services section" id="services">
+        <div class="container">
+          <div class="features reveal">
+            <article class="feature-card">
+              <h3>Pièces uniques</h3>
+              <p>Des créations en petites séries, finitions soignées et détails exclusifs.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Production locale</h3>
+              <p>Conçues à la main avec des matériaux responsables et durables.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Atelier vivant</h3>
+              <p>Venez découvrir les gestes et l'histoire derrière chaque objet.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Sur mesure</h3>
+              <p>Personnalisez vos formes, teintes et dimensions selon vos envies.</p>
+            </article>
+          </div>
+
+          <div class="showcase reveal">
+            <img src="./assets/unnamed.jpg" alt="Vitrine de céramiques artisanales" />
+          </div>
+
+          <div class="product-grid">
+            <article class="product reveal">
+              <div class="product__text">
+                <h3>Modèle "Sillage"</h3>
+                <p>
+                  Vase en grès délicat, décoré à la main, inspiré des nuances de l'océan.
+                </p>
+                <ul>
+                  <li>100% fait main</li>
+                  <li>Collection 2026</li>
+                  <li>Prix sur demande</li>
+                  <li>Format de présentation</li>
+                </ul>
+                <a href="#contact" class="btn">Boutique & RDV</a>
+              </div>
+              <img src="./assets/P1.jpg" alt="Vase modèle Sillage" class="product__image" />
+            </article>
+
+            <article class="product product--reverse reveal">
+              <img src="./assets/p2.jpg" alt="Assiette artisanale décor bleu" class="product__image" />
+              <div class="product__text">
+                <h3>Modèle "Sillage"</h3>
+                <p>
+                  Assiette en céramique façonnée à la main. Une collection florale au design pur et
+                  inspirant.
+                </p>
+                <ul>
+                  <li>100% fait main</li>
+                  <li>Finition brillante</li>
+                  <li>Usage quotidien</li>
+                  <li>Édition limitée</li>
+                </ul>
+                <a href="#contact" class="btn">Boutique & RDV</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery section" id="galerie">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2>Découvrir la galerie photo</h2>
+            <a href="#contact" class="chip">Galerie</a>
+          </div>
+
+          <div class="gallery__grid">
+            <figure class="gallery__item reveal">
+              <img src="./assets/p3.jpg" alt="Création artisanale 1" />
+            </figure>
+            <figure class="gallery__item reveal">
+              <img src="./assets/p4.jpg" alt="Création artisanale 2" />
+            </figure>
+            <figure class="gallery__item reveal">
+              <img src="./assets/p5.jpg" alt="Création artisanale 3" />
+            </figure>
+            <figure class="gallery__item reveal">
+              <img src="./assets/p6.jpg" alt="Création artisanale 4" />
+            </figure>
+            <figure class="gallery__item reveal">
+              <img src="./assets/p7.jpg" alt="Création artisanale 5" />
+            </figure>
+            <figure class="gallery__item reveal">
+              <img src="./assets/unnamed (1).jpg" alt="Création artisanale 6" />
+            </figure>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer section" id="contact">
+      <div class="container reveal">
+        <h2>Une question ?</h2>
+        <p>Écrivez-nous pour discuter d'une commande, d'un atelier ou d'une collaboration.</p>
+        <a href="mailto:bonjour@atelier-camille.fr" class="btn btn--wide">Nous contacter</a>
+        <div class="footer__links">
+          <a href="#top">Accueil</a>
+          <a href="#services">Ateliers</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#" aria-label="Instagram">Instagram</a>
+        </div>
+        <small>© L'Atelier de Camille</small>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
